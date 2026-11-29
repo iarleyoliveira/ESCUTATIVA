@@ -11,7 +11,7 @@ published: true
 ---
 Nem sempre quem precisa de uma resposta consegue chegar diretamente a quem pode oferecê-la. Entre uma demanda e sua solução, há caminhos pouco conhecidos e, por vezes, difíceis de percorrer. Algumas histórias permanecem restritas a quem as vive, enquanto outras encontram, por caminhos inesperados, pessoas capazes de mudar seu curso. A distância entre duas margens, às vezes, cabe em uma matéria.
 
-O delegado Thiago Nemi Bonametti, da Divisão Especializada de Investigações Especiais (Deic) de Santos, acompanhou de perto uma dessas histórias. O caso envolveu um canadense em situação de rua, uma reportagem publicada na internet e uma família que, mesmo a milhares de quilômetros de distância, ainda procurava por respostas. Trata-se do caso Karl Andre Van Roon. 
+O delegado Thiago Nemi Bonametti, da Divisão Especializada de Investigações Especiais (Deic) de Santos, acompanhou de perto uma dessas histórias. O caso envolveu um canadense em situação de rua, uma reportagem publicada na internet e uma família que, mesmo a milhares de quilômetros de distância, ainda procurava por respostas. 
 
 “Um advogado viu um indivíduo falando uma língua estrangeira em situação de rua e chamou a imprensa para tentar ajudar a localizar alguém da família. Fizeram uma matéria com a foto dele, mas até então ninguém foi localizado”, lembra.
 
