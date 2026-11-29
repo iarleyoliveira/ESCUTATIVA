@@ -23,13 +23,13 @@ Depois da identificação, foram realizados os procedimentos para atualização 
 
 Para Bonametti, o caso é um exemplo de como a imprensa pode contribuir com investigações. Ele ressalta que uma notícia pode alcançar pessoas que, por diferentes motivos, não procurariam uma delegacia, mas que reconhecem alguém ou se lembram de alguma situação ao acompanhar uma reportagem. 
 
-> ### “**Já aconteceu da reportagem trazer alguma informação que a gente não tinha, até porque às vezes as pessoas procuram a imprensa antes de procurar a delegacia, porque a delegacia, querendo ou não, tem um ambiente ainda mais formal”**, revela.
+> ### “**Já aconteceu da reportagem trazer alguma informação que a gente não tinha, até porque, às vezes, as pessoas procuram a imprensa antes de procurar a delegacia, porque a delegacia, querendo ou não, tem um ambiente ainda mais formal”**, revela.
 
-O delegado Carlos Eduardo Vieira Ceroni, seccional de Jacupiranga, no Vale do Ribeira, observa que a divulgação de uma ocorrência também pode despertar a atenção de testemunhas que desconheciam a importância de algo que presenciaram.
+O delegado Carlos Eduardo Vieira Ceroni, seccional de Jacupiranga, no Vale do Ribeira, destaca que a divulgação de uma ocorrência também pode despertar a atenção de testemunhas que desconheciam a importância de algo que presenciaram.
 
 “Muitas vezes, pessoas que possuem informações relevantes não sabem que determinado fato está sendo investigado ou que aquilo que presenciaram pode ter importância para a polícia. **Quando a imprensa divulga um caso, essas pessoas podem se sentir motivadas a procurar uma delegacia ou apresentar informações que até então não haviam chegado ao conhecimento dos policiais**”, explica.
 
-A delegada Izabela Coelho, titular da Delegacia de Defesa da Mulher (DDM) de Itanhaém, conta que também já recebeu informações relevantes depois da divulgação de investigações. “Já consegui informação quente, fidedigna, com base em notícias inoculadas nas redes sociais”, relata.
+A delegada Izabela Coelho, titular da Delegacia de Defesa da Mulher (DDM) de Itanhaém, conta que também já recebeu "informações quentes" depois da divulgação de investigações.
 
 Ela afirma que já conseguiu separar especulações de informações concretas e aproveitou relatos que ajudaram em investigações. O cuidado, segundo ela, está em verificar o que chega, sem desconsiderar a possibilidade de uma notícia abrir caminhos ainda desconhecidos pela polícia.
 
@@ -37,9 +37,9 @@ Ela afirma que já conseguiu separar especulações de informações concretas e
 
 A informação também pode fazer o caminho entre o poder público e a população. Em São Vicente, um episódio acompanhado por Guilherme Sibilio, chefe do gabinete da Secretaria de Imprensa e Comunicação Social da Prefeitura, mostrou que divulgar a existência de um serviço pode fazer diferença em uma situação de emergência.
 
-Ele relata que, em fevereiro de 2023, a Prefeitura inaugurou o Pronto-Socorro do Rio Branco, na Área Continental da Cidade. Menos de um mês depois, uma moradora do bairro sofreu um princípio de infarto e precisou de atendimento.
+Ele conta que, em março de 2023, menos de um mês após a Prefeitura inaugurar o Pronto-Socorro do Rio Branco, na Área Continental da Cidade, uma moradora do bairro sofreu um princípio de infarto e precisou de atendimento.
 
-“**A família dessa moradora soube da existência do novo pronto-socorro por meio da repercussão nos veículos de imprensa**”, conta o chefe de gabinete. A proximidade da unidade de saúde e a agilidade dos profissionais permitiram que ela fosse socorrida a tempo. 
+“**A família dessa moradora soube da existência do novo pronto-socorro por meio da repercussão nos veículos de imprensa**”, relata o chefe de gabinete. A proximidade da unidade de saúde e a agilidade dos profissionais permitiram que ela fosse socorrida a tempo. 
 
 > ### “**Para mim, esse é um exemplo concreto de como o Jornalismo e o Poder Público, juntos, ajudaram a salvar uma vida**”, afirma.
 
@@ -83,21 +83,19 @@ A atuação da imprensa também esteve presente em uma demanda que se arrastava 
 
 Em novembro deste ano, a cidade inaugurou a nova rodoviária, com estrutura coberta, climatizada e acessível. “Foi uma entrega histórica para a cidade, sobretudo pelo sentimento de pertencimento que representa e por colocar fim a um problema histórico que perdurou por décadas, associado ao descaso e à sensação de um caso que nunca seria resolvido”, afirma.
 
-"Em muitas situações, o cidadão encontra dificuldades para conseguir uma resposta diretamente do poder público. Quando ele procura um veículo de comunicação, passa a ter a oportunidade de **tornar aquele problema visível para um número maior de pessoas** e, principalmente, de **chamar a atenção das autoridades responsáveis**”, analisa Meilin.
+Meilin analisa que "em muitas situações, o cidadão encontra dificuldades para conseguir uma resposta diretamente do poder público. Quando ele procura um veículo de comunicação, passa a ter a oportunidade de **tornar aquele problema visível para um número maior de pessoas** e, principalmente, de **chamar a atenção das autoridades responsáveis**”.
 
-A assessora acrescenta que, quando uma situação ultrapassa o atendimento individual e repercute, ela ganha outro peso. “**Quando uma reclamação ganha repercussão jornalística, a situação muda de dimensão.** Ela passa a envolver o interesse público, a necessidade de posicionamento oficial e a responsabilidade da administração de prestar esclarecimentos à sociedade”.
+A assessora acrescenta que, quando uma situação ultrapassa o atendimento individual e repercute, ela ganha outro peso. “Ela (a situação) passa a envolver o interesse público, a necessidade de posicionamento oficial e a responsabilidade da administração de prestar esclarecimentos à sociedade”, afirma.
 
-Para Sibilio, a contribuição do Jornalismo não está apenas em dar visibilidade às reclamações, mas também na maneira como os problemas são apresentados à população. “Embora vivamos em uma nova realidade, potencializada pelo imediatismo das redes sociais, o trabalho jornalístico de apuração, ouvindo todos os lados envolvidos e sem recorrer ao alarmismo, segue essencial para que o cidadão formule sua própria opinião sobre um projeto, uma entrega ou um problema enfrentado pelo órgão público”, avalia.
+Para Sibilio, a contribuição do Jornalismo não está apenas em dar visibilidade às reclamações, mas também na maneira como os problemas são apresentados à população. “Embora vivamos em uma nova realidade, potencializada pelo imediatismo das redes sociais, o trabalho jornalístico de apuração, ouvindo todos os lados envolvidos e sem recorrer ao alarmismo, segue essencial **para que o cidadão formule sua própria opinião** sobre um projeto, uma entrega ou um problema enfrentado pelo órgão público”, avalia.
 
-O assessor relata que o trabalho jornalístico também permite que a prefeitura identifique problemas que dificilmente conseguiria acompanhar individualmente em todos os bairros. “**O contato diário com a população, muitas vezes mediado pela imprensa, é fundamental para que a Administração Municipal amplie sua capacidade de identificação de problemas** e, assim, possa direcionar a fiscalização e traçar estratégias para solucionar as demandas apresentadas”.
+O assessor ressalta que o trabalho jornalístico também permite que a prefeitura identifique problemas que dificilmente conseguiria acompanhar individualmente em todos os bairros. “**O contato diário com a população, muitas vezes mediado pela imprensa, é fundamental para que a Administração Municipal amplie sua capacidade de identificação de problemas** e, assim, possa direcionar a fiscalização e traçar estratégias para solucionar as demandas apresentadas”.
 
 **Cuidados**
 
-Se os relatos mostram como a imprensa pode ajudar a encontrar respostas e mobilizar instituições, os profissionais também fazem ressalvas sobre a maneira como as notícias são produzidas e divulgadas.
+Se os relatos mostram como a imprensa pode ajudar a encontrar respostas e mobilizar instituições, os profissionais também fazem ressalvas sobre a maneira como as notícias são produzidas e divulgadas. Izabela, por exemplo, vê o jornalismo investigativo com cautela. Embora reconheça trabalhos “extraordinários” realizados pela imprensa, considera que a busca por notícias violentas pode estimular a espetacularização de crimes e investigações.
 
-Izabela, por exemplo, vê o jornalismo investigativo com cautela. Embora reconheça trabalhos “extraordinários” realizados pela imprensa, considera que a busca por notícias violentas pode estimular a espetacularização de crimes e investigações.
-
-Ela aponta o risco de divulgar informações sigilosas e expor crianças vítimas de violência sexual e chama a atenção para a exposição de pessoas investigadas, que podem ser condenadas pela opinião pública antes mesmo de um julgamento. “E essa sentença é meio irrecorrível. **A pessoa vai estar taxada para sempre**”.
+A advogada também aponta o risco de divulgar informações sigilosas e chama a atenção para a exposição de pessoas investigadas, que podem ser condenadas pela opinião pública antes mesmo de um julgamento. “E essa sentença é irrecorrível. **A pessoa vai estar taxada para sempre**”, alerta.
 
 Bonametti também destaca que a divulgação precipitada pode comprometer uma investigação, especialmente quando envolve imagens ou detalhes sobre o modo de atuação da polícia. Em casos de desaparecimento, familiares que não recebem atualizações frequentes podem procurar a imprensa por ansiedade e falta de respostas, sem necessariamente compreender que determinadas informações precisam ser preservadas.
 
@@ -113,14 +111,14 @@ O historiador considera que uma das causas desse cenário são os algoritmos das
 
 "Isso vai gerando identidades, sentimentos de pertencimento e aglutinação de pessoas em torno de causas e ideias comuns e, em muitos casos, ocorre tanta difusão de informações falsas e de desinformação que muitas pessoas passam a acreditar em uma realidade distinta da de outras pessoas, o que é **extremamente perigoso** em nosso tempo", explica.
 
-Para Silva, embora a imprensa tenha perdido o monopólio da formação da opinião pública, isso não significa que sua credibilidade tenha acabado. "Podemos dizer que as percepções em torno do papel do Jornalismo oscilam de tempos em tempos, mas é pouco provável que um cidadão mediano não reconheça e não valorize o papel do Jornalismo em nosso tempo", analisa.
+Silva avalia que, embora a imprensa tenha perdido o monopólio da formação da opinião pública, isso não significa que sua credibilidade tenha acabado. "Podemos dizer que as percepções em torno do papel do Jornalismo oscilam de tempos em tempos, mas é pouco provável que um cidadão mediano não reconheça e não valorize o papel do Jornalismo em nosso tempo", analisa.
 
-Segundo ele, um dos caminhos para enfrentar o problema é **mostrar à sociedade como uma notícia é construída**, **quais procedimentos de apuração são utilizados** e **por que a verificação das informações importa**.
+Para o historiador, um dos caminhos para enfrentar o problema é **mostrar à sociedade como uma notícia é construída**, **quais procedimentos de apuração são utilizados** e **por que a verificação das informações importa**.
 
-**Esse esforço de transparência fortalece o próprio papel da imprensa na democracia**, avalia o historiador. Para Silva, a livre circulação de informações apuradas com rigor permite que os cidadãos acompanhem decisões, compreendam questões que afetam a sociedade e cobrem providências de quem ocupa espaços de responsabilidade pública.
+**Esse esforço de transparência fortalece o próprio papel da imprensa na democracia**, de acordo com Silva. Segundo ele, a livre circulação de informações apuradas com rigor permite que os cidadãos acompanhem decisões, compreendam questões que afetam a sociedade e cobrem providências de quem ocupa espaços de responsabilidade pública.
 
 > ### “**Em outras palavras, não existe democracia sem o livre exercício do Jornalismo**”, afirma.
 
 Meirelles, por sua vez, teme o que aconteceria em uma sociedade sem essa possibilidade de acesso à informação confiável. Para ele, a população ficaria ainda mais vulnerável à circulação de notícias falsas e versões incompletas, sem saber em quais informações poderia confiar.
 
-“Sem a imprensa, eu acho que a desinformação ou até mesmo a informação séria se perderia, vamos dizer assim, num **caos nacional.** Você não sabe o que é verdade, você não sabe o que é fake news, você não sabe o que é meia verdade”, afirma Meirelles. E conclui: “**Se não houvesse a imprensa, a gente estaria perdido**”.
+“Sem a imprensa, eu acho que a desinformação ou até mesmo a informação séria se perderia, vamos dizer assim, num **caos nacional.** Você não sabe o que é verdade, você não sabe o que é fake news, você não sabe o que é meia verdade”, afirma o advogado. E conclui: “**Se não houvesse a imprensa, a gente estaria perdido**”.
