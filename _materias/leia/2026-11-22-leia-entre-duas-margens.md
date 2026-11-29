@@ -107,11 +107,11 @@ O chefe de gabinete pontua ainda que a contribuição do Jornalismo não está a
 
 ### **Cuidados**
 
-Se os relatos mostram como a imprensa pode ajudar a encontrar respostas e mobilizar instituições, os profissionais também fazem ressalvas sobre a maneira como as notícias são produzidas e divulgadas. Izabela, por exemplo, vê o jornalismo investigativo com cautela. Embora reconheça trabalhos “extraordinários” realizados pela imprensa, considera que a busca por notícias violentas pode estimular a espetacularização de crimes e investigações.
+Se os relatos mostram como a imprensa pode ajudar a encontrar respostas e mobilizar instituições, os profissionais também fazem ressalvas sobre a maneira como as notícias são produzidas e divulgadas. A delegada Izabela, por exemplo, vê o jornalismo investigativo com cautela. Embora reconheça trabalhos “extraordinários” realizados pela imprensa, considera que a busca por notícias violentas pode estimular a espetacularização de crimes e investigações.
 
-A advogada também aponta o risco de divulgar informações sigilosas e chama a atenção para a exposição de pessoas investigadas, que podem ser condenadas pela opinião pública antes mesmo de um julgamento. “E essa sentença é irrecorrível. **A pessoa vai estar taxada para sempre**”, alerta.
+A delegada também aponta o risco de divulgar informações sigilosas e chama a atenção para a exposição de pessoas investigadas, que podem ser condenadas pela opinião pública antes mesmo de um julgamento. “E essa sentença é irrecorrível. **A pessoa vai estar taxada para sempre**”, alerta.
 
-Bonametti também destaca que a divulgação precipitada pode comprometer uma investigação, especialmente quando envolve imagens ou detalhes sobre o modo de atuação da polícia. Em casos de desaparecimento, familiares que não recebem atualizações frequentes podem procurar a imprensa por ansiedade e falta de respostas, sem necessariamente compreender que determinadas informações precisam ser preservadas.
+Bonametti destaca que a divulgação precipitada pode comprometer uma investigação, especialmente quando envolve imagens ou detalhes sobre o modo de atuação da polícia. Em casos de desaparecimento, familiares que não recebem atualizações frequentes podem procurar a imprensa por ansiedade e falta de respostas, sem necessariamente compreender que determinadas informações precisam ser preservadas.
 
 “É um trabalho que tem que respeitar o trabalho formal da polícia e evitar, como muitos jornalistas bons fazem, divulgar informações antecipadas. Conversar com as autoridades policiais antes de fazer uma divulgação 'atropelada' para evitar prejuízo às investigações”, defende o delegado.
 
