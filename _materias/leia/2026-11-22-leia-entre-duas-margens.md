@@ -49,7 +49,7 @@ Em outras circunstâncias, a relação entre imprensa e poder público ganha uma
 
 “Naquele momento, nossa equipe de comunicação tinha uma responsabilidade enorme: reunir informações oficiais e repassá-las à imprensa com a maior precisão possível. **Não estávamos lidando apenas com números, mas com vidas, famílias desesperadas e pessoas que ainda procuravam por parentes desaparecidos**”, recorda.
 
-![Manchetes sobre os desaparecidos após os deslizamentos de 2020 na Baixada Santista](/assets/uploads/DESLIZAMENTO.png)
+![](</assets/uploads/WhatsApp Image 2026-11-29 at 13.41.06.jpeg>)
 
 Segundo ela, um dos desafios foi lidar com divergências entre os números apresentados pelo Corpo de Bombeiros e pela Defesa Civil municipal sobre a quantidade de pessoas desaparecidas em uma das regiões atingidas. 
 
@@ -67,11 +67,11 @@ As orientações de saúde mudavam conforme avançava o conhecimento científico
 
 Pesquisas sobre o ecossistema informativo brasileiro, como o *Atlas da Notícia* (iniciativa do Instituto para o Desenvolvimento do Jornalismo — Projor), apontam que municípios sem veículos locais ativos — os chamados “**desertos de notícias**” — tendem a registrar **menor fiscalização do poder público** e **maior dificuldade para solucionar demandas comunitárias**. 
 
-Na Baixada Santista, o presidente da subseção de Santos da Ordem dos Advogados do Brasil (OAB), Raphael Meirelles, lembra de dois episódios acompanhados pela entidade que ilustram o efeito oposto. Um deles foi a cobrança pelo retorno do Instituto Médico Legal (IML) ao Município, em outubro de 2022. A reforma do equipamento deveria durar aproximadamente um ano, mas o prazo foi ultrapassado e o serviço permaneceu sem funcionar por quase dois anos. 
+A sétima edição do levantamento, publicada em 2025, identificou 2.504 municípios sem veículos jornalísticos locais mapeados, o equivalente a **45% das cidades brasileiras**, onde vivem aproximadamente **20,7 milhões de pessoas**. Outros 1.808 municípios foram classificados como “quase desertos”, por contarem com apenas um ou dois veículos locais.
 
-![](/assets/uploads/OAB.png)
+Na Baixada Santista, o presidente da subseção de Santos da Ordem dos Advogados do Brasil (OAB), Raphael Meirelles, lembra de dois episódios acompanhados pela entidade que mostram como a atuação da imprensa pode contribuir para a solução de problemas que se arrastam no poder público. 
 
-“Então a OAB pediu ajuda para a imprensa e, com isso, ela fez uma pressão para os órgãos públicos responsáveis, e o IML conseguiu retornar muito mais rápido”, conta o presidente da instituição. Em dezembro de 2023, o equipamento voltou a operar parcialmente. O funcionamento pleno se deu em junho de 2024.  
+Um deles foi a cobrança pelo retorno do Instituto Médico Legal (IML) ao Município, em outubro de 2022. A reforma do equipamento deveria durar aproximadamente um ano, mas o prazo foi ultrapassado e o serviço permaneceu sem funcionar por quase dois anos. “Então a OAB pediu ajuda para a imprensa e, com isso, ela fez uma pressão para os órgãos públicos responsáveis, e o IML conseguiu retornar muito mais rápido”, conta o presidente da instituição. Em dezembro de 2023, o equipamento voltou a operar parcialmente. O funcionamento pleno se deu em junho de 2024.  
 
 > ### “**O papel da imprensa é fundamental, porque além de fazer uma pressão em quem está atrasando o andamento das coisas, informa a população dos serviços que têm e, muitas vezes, não sabe”**, destaca.
 
@@ -79,7 +79,7 @@ Outra reivindicação antiga da entidade era a instalação de uma Vara de Viol�
 
 A atuação da imprensa também esteve presente em uma demanda que se arrastava havia décadas em São Vicente: as condições da antiga rodoviária. Sibilio recorda das sucessivas reportagens dando visibilidade à situação dos passageiros, que precisavam esperar pelo transporte sob sol e chuva, sem uma estrutura adequada.
 
-![Manchetes sobre a falta de estrutura da antiga rodoviária de São Vicente](/assets/uploads/RODOVIÁRIA.png)
+![](/assets/uploads/Gemini_Generated_Image_f4vw4yf4vw4yf4vw.png)
 
 Em novembro deste ano, a cidade inaugurou a nova rodoviária, com estrutura coberta, climatizada e acessível. “Foi uma entrega histórica para a cidade, sobretudo pelo sentimento de pertencimento que representa e por colocar fim a um problema histórico que perdurou por décadas, associado ao descaso e à sensação de um caso que nunca seria resolvido”, afirma.
 
@@ -104,6 +104,10 @@ Bonametti também destaca que a divulgação precipitada pode comprometer uma in
 Meirelles faz uma ressalva semelhante em relação à cobertura de processos judiciais. Para ele, é importante diferenciar a divulgação de uma decisão, que já passou pelo devido processo legal, da publicação de uma acusação apresentada por apenas um dos envolvidos. “Muitas vezes a imprensa divulga o que é passado, mas a fonte que traz a informação só escutou um lado”, observa.
 
 **O ruído em meio à informação**
+
+
+
+![](</assets/uploads/Infográfico sobre hábitos de notícias.png>)
 
 A preocupação com a qualidade da informação também aparece na análise do historiador Cesar Agenor Fernandes da Silva. Para ele, a cobertura concentrada em episódios violentos pode alterar a percepção da sociedade sobre a própria realidade. 
 
