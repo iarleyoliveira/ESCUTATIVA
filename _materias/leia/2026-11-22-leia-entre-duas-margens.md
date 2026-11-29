@@ -1,7 +1,7 @@
 ---
 title: Entre duas margens
 category: Reportagem
-description: Histórias reais que revelam o papel do Jornalismo na construção de
+description: Histórias reais revelam o papel do Jornalismo na construção de
   pontes entre a sociedade e as instituições
 author: Breno Sant'Anna, Bruna Sousa, Circy Shara e Felipe Roque
 date: 2026-11-22
@@ -9,11 +9,11 @@ cover: /assets/uploads/capa-materia-escrita-1.jpg
 cover_fit: cover
 published: true
 ---
-Em um cenário de circulação acelerada de informações, desinformação e questionamentos sobre a credibilidade da imprensa, compreender o papel do Jornalismo tornou-se um desafio ainda maior. As redes sociais facilitaram o acesso às notícias, mas também tornaram mais difícil identificar o que é confiável. Segundo levantamentos do *Digital News Report*, do Instituto Reuters, embora as redes sejam uma importante fonte de informação no Brasil, o público confia mais nas marcas jornalísticas tradicionais. Diante desse cenário, surge uma questão: **o que se perde quando a população deixa de reconhecer o valor da informação jornalística?**
+Nem sempre quem precisa de uma resposta consegue chegar diretamente a quem pode oferecê-la. Entre uma demanda e sua solução, há caminhos pouco conhecidos e, por vezes, difíceis de percorrer. Algumas histórias permanecem restritas a quem as vive, enquanto outras encontram, por caminhos inesperados, pessoas capazes de mudar seu curso. A distância entre duas margens, às vezes, cabe em uma matéria.
 
-Buscando responder essa pergunta, o ***Escutativa*** ouviu profissionais que atuam em diferentes pontos da relação entre a sociedade e as instituições. Eles compartilharam experiências que ajudam a entender como a informação pode aproximar a população do poder público e produzir efeitos que ultrapassam a notícia.
+O delegado Thiago Nemi Bonametti, da Divisão Especializada de Investigações Especiais (Deic) de Santos, acompanhou de perto uma dessas histórias. O caso envolveu um canadense em situação de rua, uma reportagem publicada na internet e uma família que, mesmo a milhares de quilômetros de distância, ainda procurava por respostas. Trata-se do caso Karl Andre Van Roon. 
 
-Uma dessas experiências marcou a trajetória do delegado Thiago Nemi Bonametti, da Divisão Especializada de Investigações Especiais (Deic) de Santos. Trata-se do caso do canadense Karl Andre Van Roon. “Um advogado viu um indivíduo falando uma língua estrangeira em situação de rua e chamou a imprensa para tentar ajudar a localizar alguém da família. Fizeram uma matéria com a foto dele, mas até então ninguém foi localizado”, lembra.
+“Um advogado viu um indivíduo falando uma língua estrangeira em situação de rua e chamou a imprensa para tentar ajudar a localizar alguém da família. Fizeram uma matéria com a foto dele, mas até então ninguém foi localizado”, lembra.
 
 A reportagem foi publicada em agosto de 2024, mas continuou disponível na internet. Em março de 2026, familiares que procuravam informações sobre o desaparecido encontraram a reportagem por meio de uma pesquisa reversa de imagens. A partir daí, entraram em contato com a polícia. 
 
