@@ -19,7 +19,7 @@ A reportagem foi publicada em agosto de 2024, mas continuou disponível na inter
 
 ![](</assets/uploads/Retrato Vintage com Arcos Abstratos.jpg>)
 
-    O canadense Karl Van Roon foi encontrado após matéria publicada pela imprensa
+    O canadense Karl Andre Van Roon foi encontrado após matéria publicada pela imprensa
 
 Os investigadores conseguiram identificar o homem, reconstruir parte de seus últimos passos e localizar um registro de óbito. “Uma pena que nós encontramos ele apenas depois de morto, mas a família conseguiu ter uma resposta apenas por causa dessa matéria da imprensa”, conta Bonametti.
 
