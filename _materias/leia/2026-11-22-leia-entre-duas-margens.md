@@ -121,15 +121,15 @@ Os hábitos de consumo de notícias ajudam a dimensionar esse ambiente. O *Digit
 
 ![](</assets/uploads/WhatsApp Image 2026-11-29 at 15.34.39.jpeg>)
 
-
+                                                    
 
 As redes sociais aparecem como fonte semanal de notícias para 53% dos entrevistados, nove pontos percentuais à frente da televisão, citada por 44%. Entre as plataformas utilizadas para acompanhar notícias, estão Instagram (49%), WhatsApp (46%) e YouTube (42%). O relatório aponta ainda que 33% dos brasileiros tiveram contato, na semana anterior à pesquisa, com notícias produzidas por criadores de conteúdo ou influenciadores dedicados principalmente ao tema.
 
-Silva avalia que, embora a imprensa tenha perdido o monopólio da formação da opinião pública, isso não significa que sua credibilidade tenha acabado. “Podemos dizer que as percepções em torno do papel do Jornalismo oscilam de tempos em tempos, mas **é pouco provável que um cidadão mediano não reconheça e não valorize o papel do Jornalismo em nosso tempo**”, analisa.
+Silva avalia que, embora a imprensa tenha perdido o monopólio da formação da opinião pública, isso não significa que sua credibilidade tenha acabado. “Podemos dizer que as percepções em torno do papel do Jornalismo oscilam de tempos em tempos, mas **é pouco provável que um cidadão mediano não reconheça e não valorize o papel do Jornalismo em nosso tempo**”, afirma.
 
-Para o historiador, um dos caminhos para enfrentar o problema é mostrar à sociedade como uma notícia é construída, quais procedimentos de apuração são utilizados e por que a verificação das informações importa. **Esse esforço de transparência fortalece o próprio papel da imprensa na democracia**, diz Silva. 
+Para o historiador, um dos caminhos para enfrentar o problema é mostrar à sociedade como uma notícia é construída, quais procedimentos de apuração são utilizados e por que a verificação das informações importa. Segundo Silva, esse esforço de transparência fortalece o próprio papel da imprensa na democracia.
 
-Segundo ele, a livre circulação de informações apuradas com rigor permite que os cidadãos acompanhem decisões, compreendam questões que afetam a sociedade e cobrem providências de quem ocupa espaços de responsabilidade pública.
+Ele ressalta que a livre circulação de informações apuradas com rigor permite que os cidadãos acompanhem decisões, compreendam questões que afetam a sociedade e cobrem providências de quem ocupa espaços de responsabilidade pública.
 
 > ### “**Em outras palavras, não existe democracia sem o livre exercício do Jornalismo**”, afirma.
 
