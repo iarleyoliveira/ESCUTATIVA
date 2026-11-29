@@ -17,6 +17,8 @@ Uma dessas histórias chegou até o delegado Thiago Nemi Bonametti, da Divisão 
 
 A reportagem foi publicada em agosto de 2024, mas continuou disponível na internet. Em março de 2026, familiares que procuravam informações sobre o desaparecido encontraram a reportagem por meio de uma pesquisa reversa de imagens. A partir daí, entraram em contato com a polícia. 
 
+![](</assets/uploads/Retrato Vintage com Arcos Abstratos.jpg>)
+
 Os investigadores conseguiram identificar o homem, reconstruir parte de seus últimos passos e localizar um registro de óbito. “Uma pena que nós encontramos ele apenas depois de morto, mas a família conseguiu ter uma resposta apenas por causa dessa matéria da imprensa”, conta Bonametti.
 
 Depois da identificação, foram realizados os procedimentos para atualização da documentação relacionada à morte, da certidão de óbito e do traslado do corpo. A família, segundo o delegado, ficou imensamente agradecida.
@@ -79,7 +81,7 @@ Outra reivindicação antiga da entidade era a instalação de uma Vara de Viol�
 
 A atuação da imprensa também esteve presente em uma demanda que se arrastava havia décadas em São Vicente: as condições da antiga rodoviária. Sibilio recorda das sucessivas reportagens dando visibilidade à situação dos passageiros, que precisavam esperar pelo transporte sob sol e chuva, sem uma estrutura adequada.
 
-![](/assets/uploads/Gemini_Generated_Image_f4vw4yf4vw4yf4vw.png)
+![](/assets/uploads/Gemini_Generated_Image_f4vw4yf4vw4yf4vw-1.png)
 
 Em novembro deste ano, a cidade inaugurou a nova rodoviária, com estrutura coberta, climatizada e acessível. “Foi uma entrega histórica para a cidade, sobretudo pelo sentimento de pertencimento que representa e por colocar fim a um problema histórico que perdurou por décadas, associado ao descaso e à sensação de um caso que nunca seria resolvido”, afirma.
 
@@ -105,15 +107,13 @@ Meirelles faz uma ressalva semelhante em relação à cobertura de processos jud
 
 **O ruído em meio à informação**
 
-
-
-![](</assets/uploads/Infográfico sobre hábitos de notícias.png>)
-
 A preocupação com a qualidade da informação também aparece na análise do historiador Cesar Agenor Fernandes da Silva. Para ele, a cobertura concentrada em episódios violentos pode alterar a percepção da sociedade sobre a própria realidade. 
 
 O historiador considera que uma das causas desse cenário são os algoritmos das redes sociais, que selecionam conteúdos capazes de manter os usuários conectados e frequentemente reforçam opiniões e crenças que já possuem. 
 
 "Isso vai gerando identidades, sentimentos de pertencimento e aglutinação de pessoas em torno de causas e ideias comuns e, em muitos casos, ocorre tanta difusão de informações falsas e de desinformação que muitas pessoas passam a acreditar em uma realidade distinta da de outras pessoas, o que é **extremamente perigoso** em nosso tempo", explica.
+
+![](</assets/uploads/WhatsApp Image 2026-11-29 at 15.34.39.jpeg>)
 
 Silva avalia que, embora a imprensa tenha perdido o monopólio da formação da opinião pública, isso não significa que sua credibilidade tenha acabado. "Podemos dizer que as percepções em torno do papel do Jornalismo oscilam de tempos em tempos, mas é pouco provável que um cidadão mediano não reconheça e não valorize o papel do Jornalismo em nosso tempo", analisa.
 
