@@ -117,11 +117,11 @@ A forma como as notícias circulam também preocupa o historiador Cesar Agenor F
 
 "Isso vai gerando identidades, sentimentos de pertencimento e aglutinação de pessoas em torno de causas e ideias comuns e, em muitos casos, ocorre tanta difusão de informações falsas e de desinformação que muitas pessoas passam a acreditar em uma realidade distinta da de outras pessoas, o que é extremamente perigoso em nosso tempo", explica.
 
-Os hábitos de consumo de notícias ajudam a dimensionar esse ambiente. O *Digital News Report 2026*, do Instituto Reuters, aponta que 36% dos brasileiros entrevistados dizem confiar nas notícias em geral, **seis pontos percentuais a menos que na edição anterior**. O levantamento também registra que 47% afirmam evitar notícias às vezes ou frequentemente e que apenas 15% pagam por conteúdo jornalístico online.
+Os hábitos de consumo de notícias ajudam a dimensionar esse ambiente. O *Digital News Report 2026*, do Instituto Reuters, aponta que 36% dos brasileiros entrevistados dizem confiar nas notícias em geral - **seis pontos percentuais a menos que na edição anterior**. O levantamento também registra que 47% afirmam evitar notícias às vezes ou frequentemente e que apenas 15% pagam por conteúdo jornalístico online.
 
 ![](</assets/uploads/WhatsApp Image 2026-11-29 at 15.34.39.jpeg>)
 
-                                                    
+               Quase metade dos brasileiros evita notícias às vezes ou frequentemente, segundo a pesquisa
 
 As redes sociais aparecem como fonte semanal de notícias para 53% dos entrevistados, nove pontos percentuais à frente da televisão, citada por 44%. Entre as plataformas utilizadas para acompanhar notícias, estão Instagram (49%), WhatsApp (46%) e YouTube (42%). O relatório aponta ainda que 33% dos brasileiros tiveram contato, na semana anterior à pesquisa, com notícias produzidas por criadores de conteúdo ou influenciadores dedicados principalmente ao tema.
 
