@@ -19,6 +19,8 @@ A reportagem foi publicada em agosto de 2024, mas continuou disponível na inter
 
 ![](</assets/uploads/Retrato Vintage com Arcos Abstratos.jpg>)
 
+                      O canadense Karl Van Roon foi encontrado após matéria publicada pela imprensa
+
 Os investigadores conseguiram identificar o homem, reconstruir parte de seus últimos passos e localizar um registro de óbito. “Uma pena que nós encontramos ele apenas depois de morto, mas a família conseguiu ter uma resposta apenas por causa dessa matéria da imprensa”, conta Bonametti.
 
 Depois da identificação, foram realizados os procedimentos para atualização da documentação relacionada à morte, da certidão de óbito e do traslado do corpo. A família, segundo o delegado, ficou imensamente agradecida.
@@ -53,6 +55,8 @@ Em outras circunstâncias, a relação entre imprensa e poder público ganha uma
 
 ![](</assets/uploads/WhatsApp Image 2026-11-29 at 13.41.06.jpeg>)
 
+                            34 pessoas morreram após os deslizamentos de terra no Guarujá em 2020
+
 Segundo ela, um dos desafios foi lidar com divergências entre os números apresentados pelo Corpo de Bombeiros e pela Defesa Civil municipal sobre a quantidade de pessoas desaparecidas em uma das regiões atingidas. 
 
 A equipe de comunicação sugeriu, então, incluir agentes comunitários de saúde, que conheciam os bairros e acompanhavam os moradores cotidianamente, nas reuniões do gabinete de crise. A participação desses profissionais ajudou a qualificar as informações e a consolidar os dados oficiais. 
@@ -81,17 +85,19 @@ Outra reivindicação antiga da entidade era a instalação de uma Vara de Viol�
 
 A atuação da imprensa também esteve presente em uma demanda que se arrastava havia décadas em São Vicente: as condições da antiga rodoviária. Sibilio recorda das sucessivas reportagens dando visibilidade à situação dos passageiros, que precisavam esperar pelo transporte sob sol e chuva, sem uma estrutura adequada.
 
+Em novembro deste ano, a cidade inaugurou a nova rodoviária, com estrutura coberta, climatizada e acessível. “Foi uma entrega histórica para a cidade, sobretudo pelo sentimento de pertencimento que representa e por colocar fim a um problema histórico que perdurou por décadas, associado ao descaso e à sensação de um caso que nunca seria resolvido”, ressalta.
+
 ![](/assets/uploads/Gemini_Generated_Image_f4vw4yf4vw4yf4vw-1.png)
 
-Em novembro deste ano, a cidade inaugurou a nova rodoviária, com estrutura coberta, climatizada e acessível. “Foi uma entrega histórica para a cidade, sobretudo pelo sentimento de pertencimento que representa e por colocar fim a um problema histórico que perdurou por décadas, associado ao descaso e à sensação de um caso que nunca seria resolvido”, afirma.
+                                              Nova rodoviária de São Vicente foi inaugurada este ano
 
-Meilin analisa que "em muitas situações, o cidadão encontra dificuldades para conseguir uma resposta diretamente do poder público. Quando ele procura um veículo de comunicação, passa a ter a oportunidade de **tornar aquele problema visível para um número maior de pessoas** e, principalmente, de **chamar a atenção das autoridades responsáveis**”.
+Meilin vê nesses episódios exemplos de como a imprensa pode aproximar a população das instituições. A assessora explica que muitas pessoas encontram dificuldades para conseguir respostas diretamente do poder público e recorrem aos veículos de comunicação para tornar seus problemas conhecidos.
 
-A assessora acrescenta que, quando uma situação ultrapassa o atendimento individual e repercute, ela ganha outro peso. “Ela (a situação) passa a envolver o interesse público, a necessidade de posicionamento oficial e a responsabilidade da administração de prestar esclarecimentos à sociedade”, afirma.
-
-Para Sibilio, a contribuição do Jornalismo não está apenas em dar visibilidade às reclamações, mas também na maneira como os problemas são apresentados à população. “Embora vivamos em uma nova realidade, potencializada pelo imediatismo das redes sociais, o trabalho jornalístico de apuração, ouvindo todos os lados envolvidos e sem recorrer ao alarmismo, segue essencial **para que o cidadão formule sua própria opinião** sobre um projeto, uma entrega ou um problema enfrentado pelo órgão público”, avalia.
+"Quando o cidadão procura um veículo de comunicação, passa a ter a oportunidade de **tornar aquele problema visível para um número maior de pessoas** e, principalmente, de **chamar a atenção das autoridades responsáveis**”, afirma. Segundo ela, quando uma situação ultrapassa o atendimento individual e repercute, o peso é outro. “A demanda passa a envolver o interesse público, a necessidade de posicionamento oficial e a responsabilidade da administração de prestar esclarecimentos à sociedade”.
 
 O assessor ressalta que o trabalho jornalístico também permite que a prefeitura identifique problemas que dificilmente conseguiria acompanhar individualmente em todos os bairros. “**O contato diário com a população, muitas vezes mediado pela imprensa, é fundamental para que a Administração Municipal amplie sua capacidade de identificação de problemas** e, assim, possa direcionar a fiscalização e traçar estratégias para solucionar as demandas apresentadas”.
+
+Para Sibilio, a contribuição do Jornalismo não está apenas em dar visibilidade às reclamações, mas também na maneira como os problemas são apresentados à população. “Embora vivamos em uma nova realidade, potencializada pelo imediatismo das redes sociais, o trabalho jornalístico de apuração, ouvindo todos os lados envolvidos e sem recorrer ao alarmismo, segue essencial **para que o cidadão formule sua própria opinião** sobre um projeto, uma entrega ou um problema enfrentado pelo órgão público”, avalia.
 
 **Cuidados**
 
