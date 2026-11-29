@@ -113,19 +113,23 @@ Meirelles faz uma ressalva semelhante em relação à cobertura de processos jud
 
 **O ruído em meio à informação**
 
-A preocupação com a qualidade da informação também aparece na análise do historiador Cesar Agenor Fernandes da Silva. Para ele, a cobertura concentrada em episódios violentos pode alterar a percepção da sociedade sobre a própria realidade. 
+A forma como as notícias circulam também preocupa o historiador Cesar Agenor Fernandes da Silva. Para ele, a cobertura concentrada em episódios violentos pode alterar a percepção da sociedade sobre a própria realidade. Uma das razões, segundo o historiador, está no funcionamento dos algoritmos das redes sociais, que selecionam conteúdos capazes de manter os usuários conectados e frequentemente reforçam opiniões e crenças que eles já possuem.
 
-O historiador considera que uma das causas desse cenário são os algoritmos das redes sociais, que selecionam conteúdos capazes de manter os usuários conectados e frequentemente reforçam opiniões e crenças que já possuem. 
+"Isso vai gerando identidades, sentimentos de pertencimento e aglutinação de pessoas em torno de causas e ideias comuns e, em muitos casos, ocorre tanta difusão de informações falsas e de desinformação que muitas pessoas passam a acreditar em uma realidade distinta da de outras pessoas, o que é extremamente perigoso em nosso tempo", explica.
 
-"Isso vai gerando identidades, sentimentos de pertencimento e aglutinação de pessoas em torno de causas e ideias comuns e, em muitos casos, ocorre tanta difusão de informações falsas e de desinformação que muitas pessoas passam a acreditar em uma realidade distinta da de outras pessoas, o que é **extremamente perigoso** em nosso tempo", explica.
+Os hábitos de consumo de notícias ajudam a dimensionar esse ambiente. O *Digital News Report 2026*, do Instituto Reuters, aponta que 36% dos brasileiros entrevistados dizem confiar nas notícias em geral, **seis pontos percentuais a menos que na edição anterior**. O levantamento também registra que 47% afirmam evitar notícias às vezes ou frequentemente e que apenas 15% pagam por conteúdo jornalístico online.
 
 ![](</assets/uploads/WhatsApp Image 2026-11-29 at 15.34.39.jpeg>)
 
-Silva avalia que, embora a imprensa tenha perdido o monopólio da formação da opinião pública, isso não significa que sua credibilidade tenha acabado. "Podemos dizer que as percepções em torno do papel do Jornalismo oscilam de tempos em tempos, mas é pouco provável que um cidadão mediano não reconheça e não valorize o papel do Jornalismo em nosso tempo", analisa.
 
-Para o historiador, um dos caminhos para enfrentar o problema é **mostrar à sociedade como uma notícia é construída**, **quais procedimentos de apuração são utilizados** e **por que a verificação das informações importa**.
 
-**Esse esforço de transparência fortalece o próprio papel da imprensa na democracia**, de acordo com Silva. Segundo ele, a livre circulação de informações apuradas com rigor permite que os cidadãos acompanhem decisões, compreendam questões que afetam a sociedade e cobrem providências de quem ocupa espaços de responsabilidade pública.
+As redes sociais aparecem como fonte semanal de notícias para 53% dos entrevistados, nove pontos percentuais à frente da televisão, citada por 44%. Entre as plataformas utilizadas para acompanhar notícias, estão Instagram (49%), WhatsApp (46%) e YouTube (42%). O relatório aponta ainda que 33% dos brasileiros tiveram contato, na semana anterior à pesquisa, com notícias produzidas por criadores de conteúdo ou influenciadores dedicados principalmente ao tema.
+
+Silva avalia que, embora a imprensa tenha perdido o monopólio da formação da opinião pública, isso não significa que sua credibilidade tenha acabado. “Podemos dizer que as percepções em torno do papel do Jornalismo oscilam de tempos em tempos, mas **é pouco provável que um cidadão mediano não reconheça e não valorize o papel do Jornalismo em nosso tempo**”, analisa.
+
+Para o historiador, um dos caminhos para enfrentar o problema é mostrar à sociedade como uma notícia é construída, quais procedimentos de apuração são utilizados e por que a verificação das informações importa. **Esse esforço de transparência fortalece o próprio papel da imprensa na democracia**, diz Silva. 
+
+Segundo ele, a livre circulação de informações apuradas com rigor permite que os cidadãos acompanhem decisões, compreendam questões que afetam a sociedade e cobrem providências de quem ocupa espaços de responsabilidade pública.
 
 > ### “**Em outras palavras, não existe democracia sem o livre exercício do Jornalismo**”, afirma.
 
