@@ -67,21 +67,23 @@ Poucas semanas depois, a chegada da pandemia de Covid-19 trouxe outro tipo de de
 
 As orientações de saúde mudavam conforme avançava o conhecimento científico sobre o vírus. Era preciso acompanhar as recomendações, atender às solicitações dos jornalistas e garantir que a população compreendesse os cuidados necessários. A assessora lembra de acompanhar entrevistas em unidades de saúde e orientar pessoalmente pessoas que chegavam assustadas, sem saber exatamente como proceder. 
 
-“**Em determinados momentos, o trabalho extrapolava a rotina tradicional de uma assessoria de imprensa**. Era preciso ter sensibilidade para entender o medo das pessoas, transmitir tranquilidade sem minimizar a gravidade da situação e, principalmente, garantir que as orientações fossem compreendidas”, relata.
+“Em determinados momentos, o trabalho extrapolava a rotina tradicional de uma assessoria de imprensa. Era preciso ter sensibilidade para entender o medo das pessoas, transmitir tranquilidade sem minimizar a gravidade da situação e, principalmente, garantir que as orientações fossem compreendidas”, relata.
 
 **Uma cobrança que sai do papel**
 
-Pesquisas sobre o ecossistema informativo brasileiro, como o *Atlas da Notícia* (iniciativa do Instituto para o Desenvolvimento do Jornalismo — Projor), apontam que municípios sem veículos locais ativos — os chamados “**desertos de notícias**” — tendem a registrar **menor fiscalização do poder público** e **maior dificuldade para solucionar demandas comunitárias**. 
+Pesquisas sobre o ecossistema informativo brasileiro, como o *Atlas da Notícia* (iniciativa do Instituto para o Desenvolvimento do Jornalismo - Projor), apontam que municípios sem veículos locais ativos - os chamados “desertos de notícias” - tendem a registrar **menor fiscalização do poder público** e **maior dificuldade para solucionar demandas comunitárias**. 
 
 A sétima edição do levantamento, publicada em 2025, identificou 2.504 municípios sem veículos jornalísticos locais mapeados, o equivalente a **45% das cidades brasileiras**, onde vivem aproximadamente **20,7 milhões de pessoas**. Outros 1.808 municípios foram classificados como “quase desertos”, por contarem com apenas um ou dois veículos locais.
 
 Na Baixada Santista, o presidente da subseção de Santos da Ordem dos Advogados do Brasil (OAB), Raphael Meirelles, lembra de dois episódios acompanhados pela entidade que mostram como a atuação da imprensa pode contribuir para a solução de problemas que se arrastam no poder público. 
 
-Um deles foi a cobrança pelo retorno do Instituto Médico Legal (IML) ao Município, em outubro de 2022. A reforma do equipamento deveria durar aproximadamente um ano, mas o prazo foi ultrapassado e o serviço permaneceu sem funcionar por quase dois anos. “Então a OAB pediu ajuda para a imprensa e, com isso, ela fez uma pressão para os órgãos públicos responsáveis, e o IML conseguiu retornar muito mais rápido”, conta o presidente da instituição. Em dezembro de 2023, o equipamento voltou a operar parcialmente. O funcionamento pleno se deu em junho de 2024.  
+Um deles foi a cobrança pelo retorno do Instituto Médico Legal (IML) ao Município, em outubro de 2022. A reforma do equipamento deveria durar aproximadamente um ano, mas o prazo foi ultrapassado e o serviço permaneceu sem funcionar por quase dois anos.
+
+“Então a OAB pediu ajuda para a imprensa e, com isso, ela fez uma pressão para os órgãos públicos responsáveis, e o IML conseguiu retornar muito mais rápido”, conta o presidente da instituição. Em dezembro de 2023, o equipamento voltou a operar parcialmente. O funcionamento pleno se deu em junho de 2024.  
+
+Outra reivindicação antiga da entidade era a instalação de uma Vara de Violência Doméstica e Familiar contra a Mulher em Santos. Segundo Meirelles a divulgação da conquista ajudou a informar a população sobre a estrutura especializada e a rede de proteção disponível. 
 
 > ### “**O papel da imprensa é fundamental, porque além de fazer uma pressão em quem está atrasando o andamento das coisas, informa a população dos serviços que têm e, muitas vezes, não sabe”**, destaca.
-
-Outra reivindicação antiga da entidade era a instalação de uma Vara de Violência Doméstica e Familiar contra a Mulher em Santos. Segundo o presidente da instituição, a divulgação da conquista ajudou a informar a população sobre a estrutura especializada e a rede de proteção disponível. 
 
 A atuação da imprensa também esteve presente em uma demanda que se arrastava havia décadas em São Vicente: as condições da antiga rodoviária. Sibilio recorda das sucessivas reportagens dando visibilidade à situação dos passageiros, que precisavam esperar pelo transporte sob sol e chuva, sem uma estrutura adequada.
 
@@ -91,13 +93,11 @@ Em novembro deste ano, a cidade inaugurou a nova rodoviária, com estrutura cobe
 
                                               Nova rodoviária de São Vicente foi inaugurada este ano
 
-Meilin vê nesses episódios exemplos de como a imprensa pode aproximar a população das instituições. A assessora explica que muitas pessoas encontram dificuldades para conseguir respostas diretamente do poder público e recorrem aos veículos de comunicação para tornar seus problemas conhecidos.
+Meilin vê nesses episódios exemplos de como a imprensa pode aproximar a população das instituições. "Quando o cidadão procura um veículo de comunicação, passa a ter a oportunidade de **tornar aquele problema visível para um número maior de pessoas** e, principalmente, de **chamar a atenção das autoridades responsáveis**”, afirma. “A demanda passa a envolver o interesse público, a necessidade de posicionamento oficial e a responsabilidade da administração de prestar esclarecimentos à sociedade”, explica.
 
-"Quando o cidadão procura um veículo de comunicação, passa a ter a oportunidade de **tornar aquele problema visível para um número maior de pessoas** e, principalmente, de **chamar a atenção das autoridades responsáveis**”, afirma. Segundo ela, quando uma situação ultrapassa o atendimento individual e repercute, o peso é outro. “A demanda passa a envolver o interesse público, a necessidade de posicionamento oficial e a responsabilidade da administração de prestar esclarecimentos à sociedade”.
+Para Sibilio, o trabalho jornalístico também permite que a prefeitura identifique problemas que dificilmente conseguiria acompanhar individualmente em todos os bairros. “O contato diário com a população, muitas vezes mediado pela imprensa, é fundamental para que a Administração Municipal amplie sua capacidade de identificação de problemas e, assim, possa direcionar a fiscalização e traçar estratégias para solucionar as demandas apresentadas”, observa.
 
-O assessor ressalta que o trabalho jornalístico também permite que a prefeitura identifique problemas que dificilmente conseguiria acompanhar individualmente em todos os bairros. “**O contato diário com a população, muitas vezes mediado pela imprensa, é fundamental para que a Administração Municipal amplie sua capacidade de identificação de problemas** e, assim, possa direcionar a fiscalização e traçar estratégias para solucionar as demandas apresentadas”.
-
-Para Sibilio, a contribuição do Jornalismo não está apenas em dar visibilidade às reclamações, mas também na maneira como os problemas são apresentados à população. “Embora vivamos em uma nova realidade, potencializada pelo imediatismo das redes sociais, o trabalho jornalístico de apuração, ouvindo todos os lados envolvidos e sem recorrer ao alarmismo, segue essencial **para que o cidadão formule sua própria opinião** sobre um projeto, uma entrega ou um problema enfrentado pelo órgão público”, avalia.
+O chefe de gabinete pontua ainda que a contribuição do Jornalismo não está apenas em dar visibilidade às reclamações, mas também na maneira como os problemas são apresentados à população. “Embora vivamos em uma nova realidade, potencializada pelo imediatismo das redes sociais, o trabalho jornalístico de apuração, ouvindo todos os lados envolvidos e sem recorrer ao alarmismo, segue essencial **para que o cidadão formule sua própria opinião** sobre um projeto, uma entrega ou um problema enfrentado pelo órgão público”, avalia.
 
 **Cuidados**
 
@@ -107,7 +107,7 @@ A advogada também aponta o risco de divulgar informações sigilosas e chama a 
 
 Bonametti também destaca que a divulgação precipitada pode comprometer uma investigação, especialmente quando envolve imagens ou detalhes sobre o modo de atuação da polícia. Em casos de desaparecimento, familiares que não recebem atualizações frequentes podem procurar a imprensa por ansiedade e falta de respostas, sem necessariamente compreender que determinadas informações precisam ser preservadas.
 
-“É um trabalho que tem que respeitar o trabalho formal da polícia e evitar, como muitos jornalistas bons fazem, divulgar informações antecipadas. Conversar com as autoridades policiais antes de fazer uma divulgação atropelada para evitar **prejuízo às investigações**”, defende o delegado.
+“É um trabalho que tem que respeitar o trabalho formal da polícia e evitar, como muitos jornalistas bons fazem, divulgar informações antecipadas. Conversar com as autoridades policiais antes de fazer uma divulgação 'atropelada' para evitar**** prejuízo às investigações”, defende o delegado.
 
 Meirelles faz uma ressalva semelhante em relação à cobertura de processos judiciais. Para ele, é importante diferenciar a divulgação de uma decisão, que já passou pelo devido processo legal, da publicação de uma acusação apresentada por apenas um dos envolvidos. “Muitas vezes a imprensa divulga o que é passado, mas a fonte que traz a informação só escutou um lado”, observa.
 
