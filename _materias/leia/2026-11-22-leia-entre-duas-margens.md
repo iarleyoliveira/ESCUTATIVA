@@ -1,8 +1,8 @@
 ---
 title: Entre duas margens
 category: Reportagem
-description: Histórias reais revelam o papel do Jornalismo na construção de
-  pontes entre a sociedade e as instituições nos dias de hoje
+description: Histórias reais revelam o papel da imprensa na construção de pontes
+  entre a sociedade e as instituições nos dias de hoje
 author: Breno Sant'Anna, Bruna Sousa, Circy Shara e Felipe Roque
 date: 2026-11-22
 cover: /assets/uploads/capa-materia-escrita-1.jpg
