@@ -19,7 +19,9 @@ A reportagem foi publicada em agosto de 2024, mas continuou disponível na inter
 
 ![](</assets/uploads/Retrato Vintage com Arcos Abstratos.jpg>)
 
-      O canadense Karl Andre Van Roon foi encontrado após matéria publicada pela imprensa
+```
+O canadense Karl Andre Van Roon foi encontrado após matéria publicada pela imprensa
+```
 
 Os investigadores conseguiram identificar o homem, reconstruir parte de seus últimos passos e localizar um registro de óbito. “Uma pena que nós encontramos ele apenas depois de morto, mas a família conseguiu ter uma resposta apenas por causa dessa matéria da imprensa”, conta Bonametti.
 
@@ -55,7 +57,9 @@ Em outras circunstâncias, a relação entre imprensa e poder público ganha uma
 
 ![](</assets/uploads/WhatsApp Image 2026-11-29 at 13.41.06.jpeg>)
 
-      34 pessoas morreram após os deslizamentos de terra no Guarujá em 2020
+```
+34 pessoas morreram após os deslizamentos de terra no Guarujá em 2020
+```
 
 Segundo ela, um dos desafios foi lidar com divergências entre os números apresentados pelo Corpo de Bombeiros e pela Defesa Civil municipal sobre a quantidade de pessoas desaparecidas em uma das regiões atingidas. 
 
@@ -91,7 +95,9 @@ Em novembro deste ano, o Município inaugurou a nova rodoviária, com estrutura 
 
 ![](/assets/uploads/Gemini_Generated_Image_f4vw4yf4vw4yf4vw-1.png)
 
-      Nova rodoviária de São Vicente foi inaugurada este ano
+```
+Nova rodoviária de São Vicente foi inaugurada este ano
+```
 
 Meilin vê nesses episódios exemplos de como a imprensa pode aproximar a população das instituições. "Quando o cidadão procura um veículo de comunicação, passa a ter a oportunidade de **tornar aquele problema visível para um número maior de pessoas** e, principalmente, de **chamar a atenção das autoridades responsáveis**”, afirma. “A demanda passa a envolver o interesse público, a necessidade de posicionamento oficial e a responsabilidade da administração de prestar esclarecimentos à sociedade”, explica.
 
@@ -121,7 +127,9 @@ Os hábitos de consumo de notícias ajudam a dimensionar esse ambiente. O *Digit
 
 ![](</assets/uploads/WhatsApp Image 2026-11-29 at 15.34.39.jpeg>)
 
-      Quase metade dos brasileiros evita notícias às vezes ou frequentemente, segundo a pesquisa
+```
+Quase metade dos brasileiros evitam notícias às vezes ou frequentemente, segundo a pesquisa
+```
 
 As redes sociais aparecem como fonte semanal de notícias para 53% dos entrevistados, nove pontos percentuais à frente da televisão, citada por 44%. Entre as plataformas utilizadas para acompanhar notícias, estão Instagram (49%), WhatsApp (46%) e YouTube (42%). O relatório aponta ainda que 33% dos brasileiros tiveram contato, na semana anterior à pesquisa, com notícias produzidas por criadores de conteúdo ou influenciadores dedicados principalmente ao tema.
 
