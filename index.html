@@ -62,6 +62,7 @@ home: true
     {% assign shown = 0 %}
     {% capture entries %}
       {% for publication in publications %}
+        {% if inicio.mostrar_destaque != false and feature_video_id != '' and publication.path == feature.path %}{% continue %}{% endif %}
         {% assign publication_category = publication.category | default: 'Reportagem' %}
         {% assign category = site.data.categorias | where: 'name', publication_category | first %}
         {% if category.format == format.id %}
