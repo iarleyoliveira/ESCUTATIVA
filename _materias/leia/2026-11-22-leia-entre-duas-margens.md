@@ -9,9 +9,9 @@ cover: /assets/uploads/capa-materia-escrita-1.jpg
 cover_fit: cover
 published: true
 ---
-Nem sempre quem precisa de uma resposta consegue chegar diretamente a quem pode oferecê-la. Entre uma demanda e sua solução, há caminhos pouco conhecidos e, por vezes, difíceis de percorrer. Algumas histórias permanecem restritas a quem as vive, enquanto outras encontram, por caminhos inesperados, pessoas capazes de mudar seu curso. A distância entre duas margens, às vezes, cabe em uma matéria.
+Nem sempre quem precisa de uma resposta consegue chegar diretamente a quem pode oferecê-la. Entre uma demanda e sua solução, existe uma distância que, por vezes, não é geográfica. Ela pode estar na falta de acesso à informação, na dificuldade de encontrar os caminhos adequados ou na ausência de alguém disposto a ouvir. Assim, algumas histórias acabam restritas a quem as vive, sem chegar ao conhecimento de outras pessoas que poderiam ajudar a transformá-las. Outras, porém, chegam a lugares inesperados e encontram pessoas e instituições capazes de mudar seu curso. São encontros que aproximam realidades e dão novos rumos para situações que pareciam sem saída. É o que acontece quando, entre duas margens, existe uma matéria.
 
-O delegado Thiago Nemi Bonametti, da Divisão Especializada de Investigações Especiais (Deic) de Santos, acompanhou de perto uma dessas histórias. O caso envolveu um canadense em situação de rua, uma reportagem publicada na internet e uma família que, mesmo a milhares de quilômetros de distância, ainda procurava por respostas. 
+Uma dessas histórias chegou até o delegado Thiago Nemi Bonametti, da Divisão Especializada de Investigações Especiais (Deic) de Santos. O caso envolveu um canadense em situação de rua, uma reportagem publicada na internet e uma família que, mesmo a milhares de quilômetros de distância, ainda procurava por respostas.
 
 “Um advogado viu um indivíduo falando uma língua estrangeira em situação de rua e chamou a imprensa para tentar ajudar a localizar alguém da família. Fizeram uma matéria com a foto dele, mas até então ninguém foi localizado”, lembra.
 
