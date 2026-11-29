@@ -39,7 +39,7 @@ A delegada Izabela Coelho, titular da Delegacia de Defesa da Mulher (DDM) de Ita
 
 Ela afirma que já conseguiu separar especulações de informações concretas e aproveitou relatos que ajudaram em investigações. O cuidado, segundo ela, está em verificar o que chega, sem desconsiderar a possibilidade de uma notícia abrir caminhos ainda desconhecidos pela polícia.
 
-**Quando a notícia chega a quem precisa**
+### **Quando a notícia chega a quem precisa**
 
 A informação também pode fazer o caminho entre o poder público e a população. Em São Vicente, um episódio acompanhado por Guilherme Sibilio, chefe do gabinete da Secretaria de Imprensa e Comunicação Social da Prefeitura, mostrou que divulgar a existência de um serviço pode fazer diferença em uma situação de emergência.
 
@@ -49,7 +49,7 @@ Ele conta que, em março de 2023, menos de um mês após a Prefeitura inaugurar 
 
 > ### “**Para mim, esse é um exemplo concreto de como o Jornalismo e o Poder Público, juntos, ajudaram a salvar uma vida**”, afirma.
 
-**Tempos de crise**
+### **Tempos de crise**
 
 Em outras circunstâncias, a relação entre imprensa e poder público ganha uma dimensão ainda mais delicada. Foi o que aconteceu com a assessora de imprensa Meilin Neves durante o deslizamento de terra de 2020 em Guarujá, provocado pelas fortes chuvas que atingiram a região. A tragédia deixou 34 mortos soterrados e mobilizou equipes de resgate, Defesa Civil, profissionais da saúde e diferentes órgãos municipais.
 
@@ -73,7 +73,7 @@ As orientações de saúde mudavam conforme avançava o conhecimento científico
 
 “Em determinados momentos, o trabalho extrapolava a rotina tradicional de uma assessoria de imprensa. Era preciso ter sensibilidade para entender o medo das pessoas, transmitir tranquilidade sem minimizar a gravidade da situação e, principalmente, garantir que as orientações fossem compreendidas”, relata.
 
-**Uma cobrança que sai do papel**
+### **Uma cobrança que sai do papel**
 
 Pesquisas sobre o ecossistema informativo brasileiro, como o *Atlas da Notícia* (iniciativa do Instituto para o Desenvolvimento do Jornalismo - Projor), apontam que municípios sem veículos locais ativos - os chamados “desertos de notícias” - tendem a registrar **menor fiscalização do poder público** e **maior dificuldade para solucionar demandas comunitárias**. 
 
@@ -105,7 +105,7 @@ Para Sibilio, o trabalho jornalístico também permite que a prefeitura identifi
 
 O chefe de gabinete pontua ainda que a contribuição do Jornalismo não está apenas em dar visibilidade às reclamações, mas também na maneira como os problemas são apresentados à população. “Embora vivamos em uma nova realidade, potencializada pelo imediatismo das redes sociais, o trabalho jornalístico de apuração, ouvindo todos os lados envolvidos e sem recorrer ao alarmismo, segue essencial **para que o cidadão formule sua própria opinião** sobre um projeto, uma entrega ou um problema enfrentado pelo órgão público”, avalia.
 
-**Cuidados**
+### **Cuidados**
 
 Se os relatos mostram como a imprensa pode ajudar a encontrar respostas e mobilizar instituições, os profissionais também fazem ressalvas sobre a maneira como as notícias são produzidas e divulgadas. Izabela, por exemplo, vê o jornalismo investigativo com cautela. Embora reconheça trabalhos “extraordinários” realizados pela imprensa, considera que a busca por notícias violentas pode estimular a espetacularização de crimes e investigações.
 
@@ -113,11 +113,11 @@ A advogada também aponta o risco de divulgar informações sigilosas e chama a 
 
 Bonametti também destaca que a divulgação precipitada pode comprometer uma investigação, especialmente quando envolve imagens ou detalhes sobre o modo de atuação da polícia. Em casos de desaparecimento, familiares que não recebem atualizações frequentes podem procurar a imprensa por ansiedade e falta de respostas, sem necessariamente compreender que determinadas informações precisam ser preservadas.
 
-“É um trabalho que tem que respeitar o trabalho formal da polícia e evitar, como muitos jornalistas bons fazem, divulgar informações antecipadas. Conversar com as autoridades policiais antes de fazer uma divulgação 'atropelada' para evitar**** prejuízo às investigações”, defende o delegado.
+“É um trabalho que tem que respeitar o trabalho formal da polícia e evitar, como muitos jornalistas bons fazem, divulgar informações antecipadas. Conversar com as autoridades policiais antes de fazer uma divulgação 'atropelada' para evitar prejuízo às investigações”, defende o delegado.
 
 Meirelles faz uma ressalva semelhante em relação à cobertura de processos judiciais. Para ele, é importante diferenciar a divulgação de uma decisão, que já passou pelo devido processo legal, da publicação de uma acusação apresentada por apenas um dos envolvidos. “Muitas vezes a imprensa divulga o que é passado, mas a fonte que traz a informação só escutou um lado”, observa.
 
-**O ruído em meio à informação**
+### **Novos tempos, velhas responsabilidades**
 
 A forma como as notícias circulam também preocupa o historiador Cesar Agenor Fernandes da Silva. Para ele, a cobertura concentrada em episódios violentos pode alterar a percepção da sociedade sobre a própria realidade. Uma das razões, segundo o historiador, está no funcionamento dos algoritmos das redes sociais, que selecionam conteúdos capazes de manter os usuários conectados e frequentemente reforçam opiniões e crenças que eles já possuem.
 
